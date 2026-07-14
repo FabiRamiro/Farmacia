@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acceso - Sistema de Gestión Clínica</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/login.css" />
+</head>
+
+<body>
+  <div class="contenedor-login">
+    <div class="row g-0 h-100">
+      <!-- Panel Izquierdo -->
+      <div class="col-lg-6 panel-izquierdo">
+        <div class="contenido-izquierdo">
+          <div class="logo-contenedor">
+            <img src="assets/img/logo-simi.png" alt="Logo Doctor Simi" class="logo-login" />
+            <h2 class="nombre-sistema">SISTEMA DE GESTIÓN CLÍNICA</h2>
+            <p class="subtitulo">Administración médica en un solo lugar</p>
+          </div>
+
+          <div class="texto-bienvenida">
+            <h1 class="titulo-principal">Un placer verte de nuevo</h1>
+            <p class="descripcion">
+              Ingresa tus credenciales para consultar y administrar la
+              información de la clínica.
+            </p>
+          </div>
+
+          <div class="decoracion-circulo circulo-1"></div>
+          <div class="decoracion-circulo circulo-2"></div>
+          <div class="decoracion-circulo circulo-3"></div>
+        </div>
+      </div>
+
+      <!-- Panel Derecho - Formulario -->
+      <div class="col-lg-6 panel-derecho">
+        <div class="contenido-derecho">
+          <div class="formulario-login">
+            <h3 class="titulo-formulario">Iniciar sesión</h3>
+            <p class="subtitulo-formulario">
+              Ingresa tu usuario y contraseña
+            </p>
+
+            <form id="formulario-login">
+              <div class="mb-4">
+                <label for="usuario" class="form-label">
+                  <i class="fas fa-user me-2"></i>Usuario
+                </label>
+                <input type="text" class="form-control input-personalizado" id="usuario"
+                  placeholder="Ingresa tu usuario" required />
+              </div>
+
+              <div class="mb-4">
+                <label for="contrasena" class="form-label">
+                  <i class="fas fa-lock me-2"></i>Contraseña
+                </label>
+                <div class="input-group">
+                  <input type="password" class="form-control input-personalizado" id="contrasena"
+                    placeholder="Ingresa tu contrasena" required />
+                  <button class="btn btn-outline-secondary" type="button" id="togglePassword">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="mb-4 form-check">
+                <input type="checkbox" class="form-check-input" id="recordarme" />
+                <label class="form-check-label" for="recordarme">
+                  Mantener sesion iniciada
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-principal w-100">
+                <i class="fas fa-sign-in-alt me-2"></i>Ingresar
+              </button>
+            </form>
+
+            <div class="texto-registro mt-3 text-center">
+              <p class="mb-0">
+                ¿No tienes cuenta?
+                <a href="#" id="btn-mostrar-registro" class="link-registro">Registrate aqui</a>
+              </p>
+            </div>
+
+            <div class="texto-ayuda mt-4">
+              <p class="mb-0">
+                Cuenta de demostración: <strong>admin</strong> / <strong>admin123</strong><br />
+                ¿Problemas para acceder? Contacta al administrador.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Registro -->
+  <div class="modal fade" id="modalRegistro" tabindex="-1" aria-labelledby="modalRegistroLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background: linear-gradient(135deg, #00a0e3 0%, #0077b5 100%); color: white;">
+          <h5 class="modal-title" id="modalRegistroLabel">
+            <i class="fas fa-user-plus me-2"></i>Crear Cuenta
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="formulario-registro">
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="reg-nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="reg-nombre" name="nombre" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="reg-apellidos" class="form-label">Apellidos</label>
+                <input type="text" class="form-control" id="reg-apellidos" name="apellidos" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="reg-email" class="form-label">Correo electronico</label>
+              <input type="email" class="form-control" id="reg-email" name="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="reg-fecha-nacimiento" class="form-label">Fecha de Nacimiento</label>
+              <input type="date" class="form-control" id="reg-fecha-nacimiento" name="fechaNacimiento" required>
+            </div>
+            <div class="mb-3">
+              <label for="reg-usuario" class="form-label">Nombre de usuario</label>
+              <input type="text" class="form-control" id="reg-usuario" name="usuario" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="reg-password" class="form-label">Contraseña</label>
+              <input type="password" class="form-control" id="reg-password" name="password" required>
+            </div>
+            <div class="mb-3">
+              <label for="reg-confirmar-password" class="form-label">Confirmar contraseña</label>
+              <input type="password" class="form-control" id="reg-confirmar-password" name="confirmarPassword" required>
+            </div>
+            <button type="submit" class="btn w-100"
+              style="background: linear-gradient(135deg, #00a0e3 0%, #0077b5 100%); color: white;">
+              <i class="fas fa-user-plus me-2"></i>Registrarse
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="assets/js/utils/config-rutas.js"></script>
+  <script src="assets/js/controllers/controlador-login.js"></script>
+</body>
+
+</html>

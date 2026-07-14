@@ -1,0 +1,57 @@
+/* Estilos para la vista de agenda */
+
+.calendario-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dia-calendario {
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 10px;
+    min-height: 100px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.dia-calendario:hover {
+    border-color: var(--color-principal);
+    box-shadow: 0 3px 10px rgba(0, 160, 227, 0.2);
+}
+
+.dia-numero {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--color-principal);
+}
+
+.dia-otro-mes {
+    opacity: 0.3;
+}
+
+.dia-hoy {
+    background: var(--color-fondo);
+    border-color: var(--color-principal);
+}
+
+.cita-mini {
+    background: var(--color-principal);
+    color: white;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    margin-top: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.encabezado-dia {
+    text-align: center;
+    font-weight: 600;
+    color: var(--color-principal);
+    padding: 10px;
+}

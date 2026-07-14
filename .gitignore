@@ -1,0 +1,28 @@
+# Configuración de editores e IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+config/database.local.php
+
+# Dependencias y resultados generados
+vendor/
+node_modules/
+dist/
+build/
+coverage/
+
+# Archivos temporales y registros
+tmp/
+*.log
+*.tmp
+*.cache

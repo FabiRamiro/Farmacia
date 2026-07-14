@@ -1,0 +1,58 @@
+/* Estilos para la vista de bitacoras */
+
+.registro-bitacora {
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    border-left: 4px solid var(--color-principal);
+    transition: all 0.3s;
+}
+
+.registro-bitacora:hover {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transform: translateX(5px);
+}
+
+.registro-bitacora.crear {
+    border-left-color: #28a745;
+}
+
+.registro-bitacora.editar {
+    border-left-color: #ffc107;
+}
+
+.registro-bitacora.eliminar {
+    border-left-color: #dc3545;
+}
+
+.registro-bitacora.login {
+    border-left-color: #00a0e3;
+}
+
+.icono-accion {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.icono-crear {
+    background: #28a745;
+}
+
+.icono-editar {
+    background: #ffc107;
+}
+
+.icono-eliminar {
+    background: #dc3545;
+}
+
+.icono-login {
+    background: #00a0e3;
+}

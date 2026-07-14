@@ -1,0 +1,125 @@
+/* Estilos para la vista de usuarios */
+
+.tarjeta-usuario {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    height: 100%;
+}
+
+.tarjeta-usuario:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.avatar-usuario-card {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-principal), var(--color-secundario));
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 1rem;
+}
+
+.nombre-usuario-card {
+    color: var(--color-principal);
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 0.3rem;
+}
+
+.rol-usuario {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.badge-rol {
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.badge-admin {
+    background: #dc3545;
+    color: white;
+}
+
+.badge-medico {
+    background: #0d6efd;
+    color: white;
+}
+
+.badge-enfermero {
+    background: #198754;
+    color: white;
+}
+
+.badge-paciente {
+    background: #6c757d;
+    color: white;
+}
+
+.info-usuario-card {
+    font-size: 0.85rem;
+    color: var(--color-texto);
+    margin-bottom: 0.3rem;
+}
+
+.info-usuario-card i {
+    color: var(--color-principal);
+    width: 18px;
+}
+
+.estado-activo {
+    color: #198754;
+}
+
+.estado-inactivo {
+    color: #dc3545;
+}
+
+.permisos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.permiso-item {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0.8rem;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.permiso-item:hover {
+    border-color: var(--color-principal);
+    background: rgba(0, 160, 227, 0.05);
+}
+
+.permiso-item.activo {
+    border-color: var(--color-principal);
+    background: rgba(0, 160, 227, 0.1);
+}
+
+.permiso-item input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+.permiso-item .badge {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+    margin-top: 0.3rem;
+}
+
+.permiso-icono {
+    color: var(--color-principal);
+    margin-right: 0.5rem;
+}
